@@ -30,14 +30,14 @@ https://play.google.com/store/apps/details?id=com.humandcoded.app
 
 
 ## Chatbot screen feature overview
-* You'll need to login to use this functionality
+* You'll need to login with your Google account to use this functionality
 * ⚠️ ⚠️ ⚠️ You'll need to sign up for Alpha preview feature. Send email to `sanan@humandcoded.com`, `mutti@humandcoded.com` or to `anton@humandcoded.com` with subject `HD_ALPHA_QA` from the Google email account you want to sign up with for Alpha preview feature.
 <img src="https://github.com/user-attachments/assets/bf331a8d-ed44-4ed5-bad4-75dfe05df745" width="40%">
 <img src="https://github.com/user-attachments/assets/134e76bf-1f6f-42e1-8959-d26c79fcfa39" width="40%"> <br>
 
-* You can have a normal conversation with the chat bot regarding recipes. The bot is optimized to only answer recipe related questions.
 * You can create new chat by hitting the chat icon on the bottom right.
-* You can delete a chat by pressing and holding a chat until it's selected and then hit the delete button on the top right. 
+* You can delete a chat by pressing and holding a chat until it's selected and then hit the delete button on the top right.
+* You can have a normal conversation with the chat bot regarding recipes. The bot is optimized to only answer recipe related questions.
 * Prompt examples:
   * Give me suggestions for French dinner
   * Provide me with Spanish recipe for lunch
