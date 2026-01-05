@@ -51,3 +51,6 @@ https://play.google.com/store/apps/details?id=com.humandcoded.app
 <img src="https://github.com/user-attachments/assets/5f3161fc-551a-4cfc-b2c3-8d7abf7ac3c6" width="40%">
 <img src="https://github.com/user-attachments/assets/461d68e1-a459-4ea7-9262-d0a77bbf9afc" width="40%">
 <img src="https://github.com/user-attachments/assets/8634afaa-847c-46dd-a5de-e49ba3f078ab" width="40%">
+
+# Feedback
+Send email to `anton@humandcoded.com` or open an issue to this repo. 
